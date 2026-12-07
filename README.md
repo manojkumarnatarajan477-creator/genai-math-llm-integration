@@ -21,7 +21,7 @@ Define the function schema and provide it to the chat completion system. When th
 
 ## PROGRAM:
 
-```
+```py
 import math
 from openai import OpenAI
 import json
